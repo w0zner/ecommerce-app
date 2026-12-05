@@ -254,7 +254,7 @@
                     @if (count($addresses) > 0)
                     <ul class="grid grid-cols-3 gap-4">
                         @foreach ($addresses as $address)
-                            <li class="{{$address->default ? 'bg-purple-200' : 'bg-white'}} p-2 rounded-md shadow-md cursor-pointer">
+                            <li class="{{$address->default ? 'bg-purple-200' : 'bg-white'}} p-2 rounded-md shadow-md cursor-pointer mb-3">
                                 <div class="p-4 flex items-center">
                                     <div>
                                         {{-- <i class="fas fa-map-marker-alt"></i> --}}

@@ -1,7 +1,7 @@
 <div class="flex flex-col space-y-2">
     @switch($order->status)
         @case(\App\Enums\OrderStatus::Pendiente)
-            <button class="underline text-blue-500 hover:no-underline text-blue-600">
+            <button wire:click="markAsProcessing({{$order->id}})" class="underline text-blue-500 hover:no-underline text-blue-600">
                 Listo
             </button>
             @break

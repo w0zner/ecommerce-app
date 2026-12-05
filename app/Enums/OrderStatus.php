@@ -7,8 +7,8 @@ enum OrderStatus: int
     case Procesando = 2;
     case Enviado = 3;
     case Completado = 4;
-    case Cancelado = 5;
-     case Fallido = 6;
-    case Devuelto = 7;
-   
+    case Fallido = 5;
+    case Devuelto = 6;
+    case Cancelado = 7;
+
 }

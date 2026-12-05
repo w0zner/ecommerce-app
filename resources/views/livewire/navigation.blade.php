@@ -85,9 +85,9 @@
                 <div class="bg-purple-600 px-4 py-3 text-white font-semibold">
                     <div class="flex justify-between items-center">
                         <span class="text-lg">
-                        Hola
+                        Bienvenido!
                     </span>
-                    <button x-on:click="open=false">
+                    <button class="btn btn-xs btn-ghost" x-on:click="open=false">
                         <i class="fas fa-times"></i>
                     </button>
                     </div>
@@ -95,7 +95,7 @@
                 <div class="h-[calc(100vh-52px)] overflow-auto">
                     <ul>
                         @foreach ($families as $family)
-                            <li x-on:mouseover="openMenu=true" x-on:mouseout="openMenu=false" wire:mouseover="$set('family_id', {{ $family->id }})">
+                            <li x-on:mouseover="openMenu=true" wire:mouseover="$set('family_id', {{ $family->id }})">
                                 <a href="{{route('families.show', $family)}}"  class="flex items-center justify-between px-4 py-4 text-gray-700 hover:bg-purple-200">
                                     {{ $family->name }}
                                     <i class="fa-solid fa-angle-right"></i>

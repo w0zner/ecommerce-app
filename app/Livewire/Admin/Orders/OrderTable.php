@@ -2,6 +2,7 @@
 
 namespace App\Livewire\Admin\Orders;
 
+use App\Enums\OrderStatus;
 use App\Models\Order;
 use Illuminate\Support\Facades\Storage;
 use Rappasoft\LaravelLivewireTables\DataTableComponent;
@@ -65,5 +66,10 @@ class OrderTable extends DataTableComponent
     public function downloadTicket(Order $order){
         //dd($order->toArray());
         return Storage::download($order->pdf_path);
+    }
+
+    public function markAsProcessing(Order $order) {
+        $order->status = OrderStatus::Procesando;
+        $order->save();
     }
 }

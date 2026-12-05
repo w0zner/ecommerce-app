@@ -36,10 +36,17 @@
                     class="radio bg-black-100 border-black-300 checked:bg-black-200 checked:text-black-600 checked:border-black-600" />
                 <span>Carry out</span>
             </label>
-            <div class="flex justify-between mt-2">
-                <p class="text-lg">Costo de envío:</p>
-                <p class="text-lg">Gs. {{ number_format($shippingCost, 0, ',', '.') }}</p>
-            </div>
+            @if(!$addresses || $addresses->count() == 0)
+                <div role="alert" class="alert bg-yellow-200 border-yellow-200 text-xs text-zinc-500 p-2 rounded-md mb-1 mt-2" class="text-xs text-zinc-500">
+                <i class="fa-solid fa-circle-info"></i>
+                <span class="">Debe tener una dirección cargada para la opción delivery.</span>
+                </div>
+            @else
+                <div class="flex justify-between mt-2">
+                    <p class="text-lg">Costo de envío:</p>
+                    <p class="text-lg">Gs. {{ number_format($shippingCost, 0, ',', '.') }}</p>
+                </div>
+            @endif
         </div>
 
 

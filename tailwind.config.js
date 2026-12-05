@@ -23,9 +23,9 @@ export default {
         },
     },
 
-    /* Configuración DaisyUI */ 
+    /* Configuración DaisyUI */
     plugins: [forms, typography, require('daisyui')],
     daisyui: {
-        themes: ["corporate", "bumblebee", "dark", "fantasy",  "cupcake", "light"], // El primero de la lista será el por defecto
+        themes: ["corporate", "bumblebee", "dark", "fantasy", "acid", "cmyk",  "cupcake", "light"], // El primero de la lista será el por defecto
     },
 };
